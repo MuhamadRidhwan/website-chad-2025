@@ -23,10 +23,10 @@ const CountDown = () => {
       const target = new Date(eventDate).getTime();
       const remaining = target - now;
       setTimeRemaining(remaining <= 0 ? 0 : remaining);
-      if (remaining <= 0) {
-        // Optional: play a sound or trigger any completion UI here
-        alert("Countdown complete!");
-      }
+      // if (remaining <= 0) {
+      //   // Optional: play a sound or trigger any completion UI here
+      //   alert("Countdown complete!");
+      // }
     };
 
     // Immediate update so UI doesn’t wait a second on mount
