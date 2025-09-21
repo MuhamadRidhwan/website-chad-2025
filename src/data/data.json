@@ -1,0 +1,351 @@
+{
+  "Header": {
+    "title": "We are a Landing Page",
+    "paragraph": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sed commodo nibh ante facilisis bibendum."
+  },
+  "About": {
+    "paragraph": ["The Faculty of Computer and Mathematical Sciences (FSKM) at Universiti Teknologi MARA (UiTM) is one of the university's largest and most dynamic ",
+    "faculties, bringing together expertise in computing, information technology, and mathematical sciences. It is organised into two main centres: the Center of Computing ",
+    "Sciences and the Center of Mathematical Sciences, reflecting its balanced focus on both technological and analytical disciplines.\n\n", 
+    "FSKM offers a wide range of academic ",
+    "programmes beginning at the diploma level, such as the Diploma in Computer Science, Diploma in Statistics, Diploma in Actuarial Science, and Diploma in Mathematical ",
+    "Sciences, which provide strong foundations for students pursuing further studies or careers in data-driven and IT-related fields. At the undergraduate level, the faculty", 
+    "provides honours degrees in areas like Computer Science, Information Technology, Netcentric Computing, Multimedia Computing, Data Communication and Networking, as well as ",
+    "specialised programmes in Statistics, Actuarial Science, Computational Mathematics, Pure Mathematics, and Management Mathematics. \n\n",
+    "Postgraduate opportunities include Master's ",
+    "programmes by coursework and research in Computer Science, Statistics, Actuarial Science, Decision Science, and Data Science, alongside Doctor of Philosophy (PhD) degrees ",
+    "in both computing and mathematical disciplines. With this comprehensive academic offering, FSKM plays a central role in producing skilled professionals and researchers ",
+    "capable of meeting the demands of the digital era and contributing to advancements in science, technology, and innovation."
+    ],
+    "Why": [
+      "Lorem ipsum dolor",
+      "Tempor incididunt",
+      "Lorem ipsum dolor",
+      "Incididunt ut labore"
+    ],
+    "Why2": [
+      "Aliquip ex ea commodo",
+      "Lorem ipsum dolor",
+      "Exercitation ullamco",
+      "Lorem ipsum dolor"
+    ]
+  },
+  "Gallery": [
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/01-large.jpg",
+      "smallImage": "img/portfolio/01-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/02-large.jpg",
+      "smallImage": "img/portfolio/02-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/03-large.jpg",
+      "smallImage": "img/portfolio/03-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/04-large.jpg",
+      "smallImage": "img/portfolio/04-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/05-large.jpg",
+      "smallImage": "img/portfolio/05-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/06-large.jpg",
+      "smallImage": "img/portfolio/06-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/07-large.jpg",
+      "smallImage": "img/portfolio/07-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/08-large.jpg",
+      "smallImage": "img/portfolio/08-small.jpg"
+    },
+    {
+      "title": "Project Title",
+      "largeImage": "img/portfolio/09-large.jpg",
+      "smallImage": "img/portfolio/09-small.jpg"
+    }
+  ],
+  "Services": [
+    {
+      "icon": "fa fa-wordpress",
+      "name": "Lorem ipsum dolor",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    },
+    {
+      "icon": "fa fa-cart-arrow-down",
+      "name": "Consectetur adipiscing",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    },
+    {
+      "icon": "fa fa-cloud-download",
+      "name": "Lorem ipsum dolor",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    },
+    {
+      "icon": "fa fa-language",
+      "name": "Consectetur adipiscing",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    },
+    {
+      "icon": "fa fa-plane",
+      "name": "Lorem ipsum dolor",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    },
+    {
+      "icon": "fa fa-pie-chart",
+      "name": "Consectetur adipiscing",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at."
+    }
+  ],
+  "Committee": [
+    {
+      "text": "PATRON",
+      "name": "PROF. DATUK Ts. DR. SHAHRIN BIN SAHIB @ SAHIBUDDIN"
+    },
+    {
+      "text": "ADVISOR",
+      "name": "PROF. DR. MOHD SAZILI SHAHIBI"
+    },
+    {
+      "text": "CHAIRMAN",
+      "name": "ASSOC. PROFESOR Ts. DR. NORJANSALIKA JANOM"
+    },
+    {
+      "text": "DIRECTOR I",
+      "name": "ASSOC. PROFESOR Ts. DR. NORAINI SEMAN"
+    },
+    {
+      "text": "DIRECTOR II",
+      "name": "DR. PRASANNA RAMAKRISNAN"
+    },
+    {
+      "text": "SECRETARY I",
+      "name": "DR. RUZANITA MAT RANI"
+    },
+    {
+      "text": "SECRETARY II",
+      "name": "DR. HASFAZILAH AHMAT"
+    },
+    {
+      "text": "TREASURER I",
+      "name": "DR. NURBAIZURA BORHAN"
+    },
+    {
+      "text": "TREASURER II",
+      "name": "MS. ZURAIDAH DERASIT"
+    },
+    {
+      "text": "SPEAKER INVITATION COMMITTEE",
+      "name": "ASSOC. PROFESOR DR. SHUZLINA ABDUL RAHMAN"
+    },
+    {
+      "text": "SPEAKER INVITATION COMMITTEE",
+      "name": "Ts. DR. SYED MOHD. ZAHID SYED ZAINAL ARIFFIN"
+    },
+    {
+      "text": "PARTICIPANT INVITATION, VIP & REGISTRATION COMMITTEE",
+      "name": "MRS. NORKHAIRUNNISA MOHAMED REDZWAN"
+    },
+    {
+      "text": "PARTICIPANT INVITATION, VIP & REGISTRATION COMMITTEE",
+      "name": "MR. MOHD. NAZRI MICHAEL NARASULA"
+    },
+    {
+      "text": "PARTICIPANT INVITATION, VIP & REGISTRATION COMMITTEE",
+      "name": "MRS. NOOR AIN NAZIRA TAMAHID"
+    },
+    {
+      "text": "PARTICIPANT INVITATION, VIP & REGISTRATION COMMITTEE",
+      "name": "MRS. SUHIDAH SOLAHAN"
+    },
+    {
+      "text": "PARTICIPANT INVITATION, VIP & REGISTRATION COMMITTEE",
+      "name": "MRS. SALWANI MD. SAPIDI"
+    },
+    {
+      "text": "ACCOMMODATION & FOOD COMMITTEE",
+      "name": "DR. SUZANA AHMAD"
+    },
+    {
+      "text": "ACCOMMODATION & FOOD COMMITTEE",
+      "name": "MRS. ZARINA SAMURI"
+    },
+    {
+      "text": "TECHNICAL & MULTIMEDIA COMMITTEE",
+      "name": "ASSOC. PROFESOR DR. NOR SHAHNIZA KAMAL BASHAH"
+    },
+    {
+      "text": "TECHNICAL & MULTIMEDIA COMMITTEE",
+      "name": "DR. MOHD. RAZIF SHAMSUDDIN"
+    },
+    {
+      "text": "TECHNICAL & MULTIMEDIA COMMITTEE",
+      "name": "MR. MUHAMAD RIDHWAN MOHAMAD RAZALI"
+    },
+    {
+      "text": "TECHNICAL & MULTIMEDIA COMMITTEE",
+      "name": "MR. AHMAD TAUFIQ HJ. MOHAMAD"
+    },
+    {
+      "text": "TECHNICAL & MULTIMEDIA COMMITTEE",
+      "name": "MS. HAFIZATUL HANIN HAMZAH"
+    },
+    {
+      "text": "TECHNICAL & MULTIMEDIA COMMITTEE",
+      "name": "MS. HANA FAKHIRA ALMARZUKI"
+    },
+    {
+      "text": "SPONSORSHIP & SOUVENIRS COMMITTEE",
+      "name": "MRS. SUZANA ZAMBRI"
+    },
+    {
+      "text": "SPONSORSHIP & SOUVENIRS COMMITTEE",
+      "name": "MRS. NURZEATUL HAMIMAH ABDUL HAMID"
+    },
+    {
+      "text": "PROTOCOL & EVENT MANAGEMENT COMMITTEE",
+      "name": "YM RAJA MOHAMAD FIKRI RAJA AZMAN"
+    },
+    {
+      "text": "PROTOCOL & EVENT MANAGEMENT COMMITTEE",
+      "name": "DR. AFDALLYNA FATHIYAH HARUN"
+    },
+    {
+      "text": "PROTOCOL & EVENT MANAGEMENT COMMITTEE",
+      "name": "DR. HEZLIN ARYANI ABD RAHMAN"
+    },
+    {
+      "text": "PROTOCOL & EVENT MANAGEMENT COMMITTEE",
+      "name": "DR. NOOR LATIFFAH ADAM"
+    },
+    {
+      "text": "EXHIBITIONS AND BOOTHS COMMITTEE",
+      "name": "DR. RINIE NARINIE MOHD. NASIR"
+    },
+    {
+      "text": "EXHIBITIONS AND BOOTHS COMMITTEE",
+      "name": "DR. AMIRAH MOHAMAD SAHAR"
+    },
+    {
+      "text": "LOGISTICS & SECURITY COMMITTEE",
+      "name": "MR. SIDIK RATHI"
+    },
+    {
+      "text": "LOGISTICS & SECURITY COMMITTEE",
+      "name": "MR. MUHAMMAD AMIRUL IZZAT AHMAD ZABIDI"
+    },
+    {
+      "text": "LOGISTICS & SECURITY COMMITTEE",
+      "name": "MR. MUHAMMAD HAFIZUDDIN MOHD DIAH"
+    }
+  ],
+  "Committee-old": [
+    {
+      "img": "img/testimonials/01.jpg",
+      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+      "name": "John Doe"
+    },
+    {
+      "img": "img/testimonials/02.jpg",
+      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+      "name": "Johnathan Doe"
+    },
+    {
+      "img": "img/testimonials/03.jpg",
+      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+      "name": "John Doe"
+    },
+    {
+      "img": "img/testimonials/04.jpg",
+      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+      "name": "Johnathan Doe"
+    },
+    {
+      "img": "img/testimonials/05.jpg",
+      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+      "name": "John Doe"
+    },
+    {
+      "img": "img/testimonials/06.jpg",
+      "text": "\"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed dapibus leo nec ornare diam sedasd commodo nibh ante facilisis bibendum dolor feugiat at.\"",
+      "name": "Johnathan Doe"
+    }
+  ],
+  "KeynoteSpeakers": [
+    {
+      "img": "img/team/01.jpg",
+      "name": "John Doe",
+      "job": "Director"
+    },
+    {
+      "img": "img/team/02.jpg",
+      "name": "Mike Doe",
+      "job": "Senior Designer"
+    },
+    {
+      "img": "img/team/03.jpg",
+      "name": "Jane Doe",
+      "job": "Senior Designer"
+    },
+    {
+      "img": "img/team/04.jpg",
+      "name": "Karen Doe",
+      "job": "Project Manager"
+    }
+  ],
+  "Contact": {
+    "address1": "Faculty of Computer and Mathematical Sciences",
+    "address2": "Bangunan Al-Khawarizmi",
+    "address3": "Universiti Teknologi MARA",
+    "address4": "40450 Shah Alam,",
+    "address5": "Selangor Darul Ehsan Malaysia.",
+    "phone": "+603-5543 5329",
+    "email": "fskmnews@uitm.edu.my",
+    "facebook": "fb.com",
+    "twitter": "twitter.com",
+    "youtube": "youtube.com"
+  },
+  "Home": {"paragraph":[ "Conference of Heads of Academic Departments (CHAD) 2025 is an annual initiative that brings together UiTM's academic leadership to exchange views, share experiences, and explore new approaches in academic management. Since its introduction in 2013, CHAD has become an important platform for strengthening leadership culture, fostering innovation, and encouraging cross-faculty and cross-campus collaboration.",
+
+    "For 2025, the Faculty of Computer and Mathematical Sciences (FSKM) has been entrusted to host CHAD, highlighting the theme",
+    "<div style='text-align:center;'><strong>Empowering Academic Leadership for Global Excellence in the Digital Age</strong><br>(Memperkasa Kepimpinan Akademik untuk Kecemerlangan Global dalam Era Digital)</div>",
+       
+    "This theme reflects UiTM's leadership at the forefront of transformation, championing the integration of human wisdom with artificial intelligence in an ethical and strategic manner. By positioning technology as a strategic partner rather than a replacement, UiTM has the potential to redefine the future of higher education through talent empowerment, strengthening values-based governance, and optimizing individual potential.",
+    
+    "In line with the mission Globally Renowned, Locally Rooted, UiTM continues to explore the frontiers of research and education by applying emerging technologies that are relevant and highly potential to meet the needs of the university, community, national aspirations, and global demands. CHAD 2025 positions UiTM as a leader in technology-driven innovation anchored in human values, integrity, ethics, and local wisdom, with a commitment to producing highly skilled graduates who are globally minded, deeply rooted in identity, and socially responsible."
+  ]},
+  "Home-old": [ 
+    {
+      "icon": "fa fa-comments-o",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    },
+    {
+      "icon": "fa fa-bullhorn",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    },
+    {
+      "icon": "fa fa-group",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    },
+    {
+      "icon": "fa fa-magic",
+      "title": "Lorem ipsum",
+      "text": "Lorem ipsum dolor sit amet placerat facilisis felis mi in tempus eleifend pellentesque natoque etiam."
+    }
+  ]
+}
